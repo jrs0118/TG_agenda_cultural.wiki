@@ -1,33 +1,33 @@
-1. Para ciudadanos - Página principal
+# 1. Para ciudadanos - Página principal
 
-* 1. Entrar a la página principal
-* 2. Ver todos los eventos disponibles
-* 3. Filtrar por categoría, fecha o ubicación
-* 4. Ver detalles de cada evento (fecha, hora, lugar, dirección)
+* - Entrar a la página principal
+* - Ver todos los eventos disponibles
+* - Filtrar por categoría, fecha o ubicación
+* - Ver detalles de cada evento (fecha, hora, lugar, dirección)
 
-2. Para administradores
+# 2. Para administradores
 
 *Iniciar sesión
 
 - Correo: admin@agendacultural.com
 - Contraseña: password
 
-*Gestionar eventos
+## Gestionar eventos
 
 - Crear evento: nombre, descripción, imagen, fecha, hora, categoría, ubicación
 - Editar evento
 - Eliminar evento
 - Listar eventos
 
-**Gestionar categorías
+## Gestionar categorías
 
 - Crear, editar o eliminar categorías
 
-**Ver ubicaciones
+## Ver ubicaciones
 
 - Listar todas las ubicaciones registradas
 
-**5. Generar reportes
+# 5. Generar reportes
 
 - Reporte listado de eventos (Excel)
 - Reporte resumen ejecutivo (Excel)
