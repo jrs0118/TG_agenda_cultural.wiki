@@ -14,4 +14,4 @@ Tecnologías utilizadas:
 - PostgreSQL
 - Tailwind CSS
 - Blade
-- JavaScript
+
