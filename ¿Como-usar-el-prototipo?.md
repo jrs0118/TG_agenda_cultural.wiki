@@ -1,13 +1,13 @@
 # 1. Para ciudadanos - Página principal
 
-* - Entrar a la página principal
-* - Ver todos los eventos disponibles
-* - Filtrar por categoría, fecha o ubicación
-* - Ver detalles de cada evento (fecha, hora, lugar, dirección)
+* Entrar a la página principal
+* Ver todos los eventos disponibles
+* Filtrar por categoría, fecha o ubicación
+* Ver detalles de cada evento (fecha, hora, lugar, dirección)
 
 # 2. Para administradores
 
-*Iniciar sesión
+## Iniciar sesión
 
 - Correo: admin@agendacultural.com
 - Contraseña: password
@@ -29,16 +29,16 @@
 
 # 5. Generar reportes
 
-- Reporte listado de eventos (Excel)
-- Reporte resumen ejecutivo (Excel)
+* Reporte listado de eventos (Excel)
+* Reporte resumen ejecutivo (Excel)
 
-**6. Configurar perfil
+# 6. Configurar perfil
 
-- Editar nombre y teléfono
-- Cambiar contraseña
+* Editar nombre y teléfono
+* Cambiar contraseña
 
-**7. Gestionar usuarios 
+# 7. Gestionar usuarios 
 
-- Crear gestores culturales
-- Editar o eliminar usuarios
-- Ver roles y permisos
+* Crear gestores culturales
+* Editar o eliminar usuarios
+* Ver roles y permisos
