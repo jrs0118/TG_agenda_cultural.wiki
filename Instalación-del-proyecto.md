@@ -1,5 +1,0 @@
-DER
-tablas
-relaciones
-migraciones
-PostgreSQL
