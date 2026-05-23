@@ -6,10 +6,10 @@ php artisan serve
 ## Crear tablas
 php artisan migrate 
 
-## *Cargar datos iniciales      
+## Cargar datos iniciales      
 php artisan db:seed
 
-## *Reiniciar base de datos         
+## Reiniciar base de datos         
 php artisan migrate:fresh    
 
 # 3. Limpiar caché
